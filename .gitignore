@@ -50,3 +50,8 @@ app.*.map.json
 web/
 *.js
 *.html
+
+web/
+android/build/
+UTS 2026 TRPL B.pdf
+lib.zip
